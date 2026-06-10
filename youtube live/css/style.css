@@ -1,0 +1,24 @@
+.section{
+    height: 200px;
+    width: 200px;
+    margin:opx auto;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: aqua;
+}
+.section img{
+
+    width: 100%;
+height: 100%;
+}
+.button{
+    margin: 0px auto;
+}
+.card{
+    height: 100%;
+    width: 0px auto;
+}
+.footer{
+
+    height: 300px;
+}
